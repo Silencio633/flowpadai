@@ -1,0 +1,42 @@
+
+{
+  "name": "FlowPad AI",
+  "short_name": "FlowPad",
+  "description": "Companion criativo para artistas de música urbana.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait",
+  "categories": ["music", "productivity"],
+  "icons": [
+    {
+      "src": "https://fonts.gstatic.com/s/i/short-term/release/googlettf/music_note/default/192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://fonts.gstatic.com/s/i/short-term/release/googlettf/music_note/default/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nova Letra",
+      "short_name": "Nova",
+      "description": "Começar a escrever agora",
+      "url": "./?view=lyrics",
+      "icons": [{ "src": "https://fonts.gstatic.com/s/i/short-term/release/googlettf/add/default/96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Dicionário",
+      "short_name": "Rimas",
+      "description": "Pesquisar rimas",
+      "url": "./?view=dictionary",
+      "icons": [{ "src": "https://fonts.gstatic.com/s/i/short-term/release/googlettf/book/default/96.png", "sizes": "96x96" }]
+    }
+  ]
+}

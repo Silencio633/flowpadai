@@ -1,0 +1,7 @@
+{
+  "name": "FlowPad AI",
+  "description": "A creative companion for music artists designed to eliminate writer's block with real-time AI suggestions for rhymes, wordplay, and instrumentals.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
